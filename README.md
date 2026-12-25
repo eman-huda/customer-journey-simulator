@@ -87,5 +87,4 @@ events in `handleEvent`, and replace the in-memory state with a database.
 
 ## Sample data
 
-All customers, products and prices are fictional samples. Results come only from clicks made during
-the demo.
+All customers, products and prices are fictional samples. 
